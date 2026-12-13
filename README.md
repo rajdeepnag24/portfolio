@@ -17,7 +17,7 @@ Personal portfolio site. Two kinds of work sit side by side: **paintings** in oi
 | **Trippie — Reel to Real** | A living Canvas inside MakeMyTrip that turns a saved Instagram reel into a booked trip. MMT Young Turks' Challenge, 2026. | [Prototype](https://www.figma.com/proto/ljjwusqf0C3P7tymk1eEoj/Trippie-%E2%80%94-Living-board-journey?node-id=26-8082) · [Deck](images/projects/trippie-reel-to-real.pdf) |
 | **Brandfluence** | From 25 interviews to a tested MVP for a creator–brand marketplace. ISB product-discovery case study, 2026. | [Live demo](https://brandfluence-rosy.vercel.app) · [Repo](https://github.com/rajdeepnag24/brandfluence) |
 | **Razorpay Dues** | A Razorpay app feature that groups unpaid payment links by client and drafts a WhatsApp nudge. Razorpay AI × PM Build Challenge, 2026. | [Live demo](https://razorpay-dues-rajdeepnag2410-5143.vercel.app) · [Repo](https://github.com/rajdeepnag24/razorpay-dues) |
-| **Payday Hub** | A Paytm-inspired concept for planning recurring payments. 2026. | [Live demo](https://payday-hub-vercel.vercel.app/) · [Repo](https://github.com/rajdeepnag24/paytm-payday-hub) |
+| **Payday Hub** | Moving rent and family payments to Paytm by owning payday. Paytm UPI Growth Challenge, national runners-up, 2026. | [Live demo](https://payday-hub-vercel.vercel.app/) · [Repo](https://github.com/rajdeepnag24/paytm-payday-hub) |
 | **CreATE** | A recipe-manager web app, built as a class project — full case study. | [Case study](create.html) |
 | **SociusQR** | A platform for sharing customizable QR profiles — case study. | [Case study](sociusqr.html) |
 
